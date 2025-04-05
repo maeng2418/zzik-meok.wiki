@@ -1,5 +1,3 @@
-# Turborepo 가이드
-
 ## 목차
 1. [Turborepo란?](#turborepo란)
 2. [Turborepo의 주요 장점](#turborepo의-주요-장점)
